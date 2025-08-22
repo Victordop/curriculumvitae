@@ -1,0 +1,111 @@
+body {
+  background-color: #d8d8d8;
+  margin: 50px 0px 0px 50px;
+  max-width: 1000px;
+}
+/*Estiliza o título do site*/
+header h1 {
+  display: flex;
+  margin-bottom: 40px;
+  justify-content: center;
+  font-size: 3rem;
+}
+/*Posiciona o menu de navegação*/
+.nav-menu {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 15px;
+  list-style: none;
+  padding: 5px;
+  flex-wrap: nowrap;
+  border-radius: 10px;
+}
+
+/*Aplica efeito quando o mouse está por cima do menu de navegação*/
+.nav-menu li a:hover {
+  background-color: #007bff;
+}
+
+/*Estiliza os botões do menu de navegação*/
+.nav-menu li a {
+  padding: 5px;
+  border: 2px solid black;
+  border-radius: 4px;
+  color: black;
+  text-decoration: none;
+}
+
+.lista-formacao {
+  list-style: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* Estilos para os rótulos */
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+/* Estilos para os campos de input e textarea */
+.form-group input,
+.form-group textarea {
+  width: 50%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 1em;
+}
+
+/* Estilo para quando o campo está clicado*/
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Estiliza o botão de envio */
+button[type='submit'] {
+  display: inline-block;
+  width: 50%;
+  padding: 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer; /* Muda o cursor para indicar que é clicável */
+  transition: background-color 0.3s ease; /* Transição suave na cor */
+}
+
+/* Estilo para quando o mouse passa por cima do botão */
+button[type='submit']:hover {
+  background-color: #0056b3;
+}
+
+footer {
+  /*posiciona o rodapé*/
+  padding: 20px;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+a {
+  /*retira o sublinhado do link da seção de portfólio*/
+  text-decoration: none;
+}
